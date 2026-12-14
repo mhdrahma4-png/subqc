@@ -1,0 +1,13 @@
+WEBVTT
+
+NOTE this block is a comment and must be skipped
+
+intro
+00:00:01.000 --> 00:00:04.000 line:90% align:middle
+<v Roger>Hello from the interview.</v>
+
+00:00:04.000 --> 00:00:04.300
+Tiny cue
+
+00:00:05.000 --> 00:00:06.000
+This line is deliberately far too long to fit on one screen at once
