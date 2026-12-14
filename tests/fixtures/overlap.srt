@@ -1,0 +1,11 @@
+1
+00:00:01,000 --> 00:00:04,000
+First line of the file
+
+2
+00:00:03,500 --> 00:00:06,000
+This cue starts before the first one ends
+
+3
+00:00:06,000 --> 00:00:06,000
+Zero length
