@@ -1,0 +1,19 @@
+1
+00:00:00,500 --> 00:00:03,200
+مرحبا بيكم في القناة، النهاردة حنتكلم عن المونتاج
+
+2
+00:00:03,000 --> 00:00:06,500
+Today we look at three ways to cut faster
+
+3
+00:00:06,500 --> 00:00:06,500
+
+
+4
+00:00:07,000 --> 00:00:07,400
+Short one
+
+5
+00:00:07,300 --> 00:00:15,000
+This cue stays on screen for almost eight seconds and carries far more text than anyone can read while also watching the picture, which is exactly the kind of problem this tool is meant to catch before delivery
