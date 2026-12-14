@@ -1,0 +1,9 @@
+1
+00:00:01,000 --> 00:00:02,000
+A cue that parses
+
+this block has no timing line at all
+
+2
+00:00:03,000 --> 00:00:04,000
+Another cue that parses
